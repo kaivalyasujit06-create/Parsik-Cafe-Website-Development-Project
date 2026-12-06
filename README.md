@@ -1,2 +1,0 @@
-# Parsikcafe
-Cafe
