@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Parsik Cafe</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar-custom container">
+            <a href="index.html" class="brand-link">
+                <img src="images/logo.webp" alt="Parsik Cafe Logo" width="44" height="44" class="brand-logo">
+                <span class="brand-name">PARSIK CAFE</span>
+            </a>
+            <ul id="nav-links" class="nav-links">
+                <li><a href="index.html" class="nav-item-link ">Home</a></li>
+                <li><a href="about.html" class="nav-item-link ">About</a></li>
+                <li><a href="menu.html" class="nav-item-link ">Menu</a></li>
+                <li><a href="contact.html" class="nav-item-link active">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button type="button" id="theme-toggle" class="btn-pill-outline">Dark Mode</button>
+                <button type="button" id="menu-toggle" class="btn-pill-outline menu-toggle-btn">Menu</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner-emerald">
+            <div class="container">
+                <span class="tilted-badge-gold">VISIT US</span>
+                <h1 class="mega-heading-light mt-3">FIND <span class="gold-text">PARSIK CAFE.</span></h1>
+                <p class="section-sub-light">Opposite Reliance Market, Parsik Nagar, Kalwa, Thane.</p>
+            </div>
+        </section>
+
+        <section class="section-cream">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-5 mb-4">
+                        <div class="polaroid-card no-tilt">
+                            <h2>Cafe Details</h2>
+                            <p><strong>Address:</strong> Opposite Reliance Market, Parsik Nagar, Kalwa, Thane</p>
+                            <p><strong>Phone:</strong> <a href="tel:+918752939999">87529 39999</a></p>
+                            <p><strong>Hours:</strong> [TO REPLACE]</p>
+                            <p><strong>Instagram:</strong> <a href="[TO REPLACE]" target="_blank">@parsikcafe</a></p>
+                            <a href="https://maps.google.com/?q=Parsik+Cafe+Parsik+Nagar+Kalwa+Thane" target="_blank" class="btn-pill-emerald mt-2">Open in Google Maps</a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-7">
+                        <div class="polaroid-card no-tilt">
+                            <h2>Send an Inquiry</h2>
+                            <form id="contact-form" action="mailto:[TO REPLACE]" method="post">
+                                <div class="form-group">
+                                    <label for="customer-name">Your Name</label>
+                                    <input type="text" id="customer-name" name="customerName" required minlength="2" maxlength="50">
+                                </div>
+                                <div class="form-group">
+                                    <label for="customer-email">Your Email</label>
+                                    <input type="email" id="customer-email" name="customerEmail" required>
+                                </div>
+                                <div class="form-group">
+                                    <p class="form-label-text">Reason for Inquiry</p>
+                                    <label class="radio-label">
+                                        <input type="radio" name="visitType" value="Table Visit" required> Table Visit
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="visitType" value="Party / Group"> Party / Group
+                                    </label>
+                                </div>
+                                <div class="form-group">
+                                    <label for="customer-message">Your Message</label>
+                                    <input type="text" id="customer-message" name="customerMessage" required minlength="5" maxlength="200">
+                                </div>
+                                <div class="form-buttons">
+                                    <button type="button" id="check-form-btn" class="btn-pill-outline-dark">Check Details</button>
+                                    <button type="submit" class="btn-pill-emerald">Send Message</button>
+                                </div>
+                                <p id="form-status" class="form-status-msg"></p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row footer-grid">
+                <div class="col-md-3 mb-4">
+                    <h3 class="footer-brand">PARSIK CAFE<span class="gold-dot">.</span></h3>
+                    <p class="footer-desc">Good food. Better mood. Aesthetic vibes, freshly made pizzas, giant burgers, and grills in Kalwa.</p>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <p class="footer-heading">EXPLORE</p>
+                    <ul class="footer-list">
+                        <li><a href="index.html" class="footer-link">Home</a></li>
+                        <li><a href="menu.html" class="footer-link">Full Menu</a></li>
+                        <li><a href="about.html" class="footer-link">Our Story</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact &amp; Visit</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <p class="footer-heading">VISIT US</p>
+                    <p class="footer-desc">Opposite Reliance Market, Parsik Nagar, Kalwa, Thane</p>
+                    <p class="footer-desc">Hours: [TO REPLACE]</p>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <p class="footer-heading">CONNECT</p>
+                    <a href="tel:+918752939999" class="btn-hard-gold">CALL 87529 39999</a>
+                    <p class="footer-insta"><a href="[TO REPLACE]" target="_blank" class="footer-link">@parsikcafe on Instagram</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>2026 Parsik Cafe, Kalwa. Built with owner permission.</p>
+                <p>Crafted in Kalwa, for good food lovers.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

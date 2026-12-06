@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Parsik Cafe</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar-custom container">
+            <a href="index.html" class="brand-link">
+                <img src="images/logo.webp" alt="Parsik Cafe Logo" width="44" height="44" class="brand-logo">
+                <span class="brand-name">PARSIK CAFE</span>
+            </a>
+            <ul id="nav-links" class="nav-links">
+                <li><a href="index.html" class="nav-item-link ">Home</a></li>
+                <li><a href="about.html" class="nav-item-link ">About</a></li>
+                <li><a href="menu.html" class="nav-item-link active">Menu</a></li>
+                <li><a href="contact.html" class="nav-item-link ">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button type="button" id="theme-toggle" class="btn-pill-outline">Dark Mode</button>
+                <button type="button" id="menu-toggle" class="btn-pill-outline menu-toggle-btn">Menu</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner-emerald">
+            <div class="container">
+                <span class="tilted-badge-gold">FULL MENU</span>
+                <h1 class="mega-heading-light mt-3">COME HUNGRY. <span class="gold-text">LEAVE HAPPY.</span></h1>
+                <p class="section-sub-light">Pizzas, Giant Burgers, Barbeque Grills, and Wraps. GST applicable*</p>
+            </div>
+        </section>
+
+        <section class="section-cream">
+            <div class="container">
+                <!-- Category Filter Buttons -->
+                <div class="filter-bar">
+                    <button type="button" class="filter-btn active" data-filter="all">All Items</button>
+                    <button type="button" class="filter-btn" data-filter="pizzas">Pizzas</button>
+                    <button type="button" class="filter-btn" data-filter="burgers">Burgers &amp; Grill</button>
+                    <button type="button" class="filter-btn" data-filter="wraps">Wraps</button>
+                </div>
+
+                <!-- Structured Menu Table -->
+                <div class="menu-table-wrap">
+                    <table class="menu-table">
+                        <thead>
+                            <tr>
+                                <th>Category</th>
+                                <th>Dish &amp; Description</th>
+                                <th>Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Non Veg Pizzas</span></td>
+                            <td><strong>Chicken Tikka Pizza</strong><br><span class="menu-desc">Chicken Marinated In Indian Tandoor Spicy, Onion, Capsicum Mint Mayo & Cheese</span></td>
+                            <td class="menu-price">Rs. 350</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Non Veg Pizzas</span></td>
+                            <td><strong>Chicken Makhani Pizza</strong><br><span class="menu-desc">Chicken Marinated In India Tandoori Spice, Onion, Capsicum, Chilli, Creamy Tomato Sauce & Cheese</span></td>
+                            <td class="menu-price">Rs. 350</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Non Veg Pizzas</span></td>
+                            <td><strong>Steak N Cheese Pizza</strong><br><span class="menu-desc">Chicken In Marinated Teriyaki Style, Caramelized</span></td>
+                            <td class="menu-price">Rs. 350</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Non Veg Pizzas</span></td>
+                            <td><strong>Firey Chicken Pizza</strong><br><span class="menu-desc">Spicy Tender Chicken Cubes, Hot N Spicy Cheese</span></td>
+                            <td class="menu-price">Rs. 350</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Non Veg Pizzas</span></td>
+                            <td><strong>Seekh Kabab Pizza</strong><br><span class="menu-desc">Chicken Seekh Kebabs, Onion, Capsicum, Mint Mayo & Cheese</span></td>
+                            <td class="menu-price">Rs. 370</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Non Veg Pizzas</span></td>
+                            <td><strong>Chicken Cheese N Peppers Pizza</strong><br><span class="menu-desc">Chicken Marinated In White Sauce, Bell Peppers, Thousand Island Sauce & Cheese</span></td>
+                            <td class="menu-price">Rs. 370</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Non Veg Pizzas</span></td>
+                            <td><strong>BBQ Smokey Chicken Pizza</strong><br><span class="menu-desc">Chicken Marinated In Smoke Bbq Sauce Caramelized Onion, Mayo & Cheese</span></td>
+                            <td class="menu-price">Rs. 365</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Non Veg Pizzas</span></td>
+                            <td><strong>Chicken Cheese Splurge Pizza</strong><br><span class="menu-desc">Chicken Marinated In White Sauce, Thousand Island Dressing & Cheese</span></td>
+                            <td class="menu-price">Rs. 365</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Non Veg Pizzas</span></td>
+                            <td><strong>Tandoori Chicken Pizza</strong><br><span class="menu-desc">Chicken Marinated In Indian Tandoori Spicy, Onion, Capsicum, Tandoori Sauce & Cheese</span></td>
+                            <td class="menu-price">Rs. 360</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Non Veg Pizzas</span></td>
+                            <td><strong>Peri Peri Chicken Pizza</strong><br><span class="menu-desc">Chicken Marinated In Indian Tandoori Spicy, Onion, Capsicum, Peri Peri Sauce & Cheese</span></td>
+                            <td class="menu-price">Rs. 360</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Veg Pizzas</span></td>
+                            <td><strong>Paneer Mushroom, Onion Pizza</strong><br><span class="menu-desc">Sauted Paneer With Mushroom, Caramelized Onion, Mayo & Cheese</span></td>
+                            <td class="menu-price">Rs. 360</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Veg Pizzas</span></td>
+                            <td><strong>Margarita Pizza</strong><br><span class="menu-desc">Dressing With Cheese And Herbs</span></td>
+                            <td class="menu-price">Rs. 300</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Veg Pizzas</span></td>
+                            <td><strong>Mushroom Onion Pizza</strong><br><span class="menu-desc">Sauted Mushroom, Caramelized Onion, Mayo & Cheese</span></td>
+                            <td class="menu-price">Rs. 350</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Veg Pizzas</span></td>
+                            <td><strong>Paneer Tikka Pizza</strong><br><span class="menu-desc">Paneer Marinated In India Tandoori Spices, Onion, Capsicum, Mint Mayo & Cheese</span></td>
+                            <td class="menu-price">Rs. 350</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Veg Pizzas</span></td>
+                            <td><strong>Paneer Makhani Pizza</strong><br><span class="menu-desc">Paneer Marinated In Indian Tandoori Spices, Onion, Capsicum, Chilli Creamy Tomato Sauce & Cheese</span></td>
+                            <td class="menu-price">Rs. 360</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Veg Pizzas</span></td>
+                            <td><strong>Paneer Cheese N Peppers Pizza</strong><br><span class="menu-desc">Paneer Marinated White Mayo, Bell Peppers, Thousand Island Mayo & Cheese</span></td>
+                            <td class="menu-price">Rs. 360</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Veg Pizzas</span></td>
+                            <td><strong>Paneer Cheese Splurge Pizza</strong><br><span class="menu-desc">Paneer Marinated In White Mayo Sauce, Thousand Island Mayo & Cheese</span></td>
+                            <td class="menu-price">Rs. 355</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Veg Pizzas</span></td>
+                            <td><strong>Corn Cheese Pizza</strong><br><span class="menu-desc">Steamed Corn & Cheese</span></td>
+                            <td class="menu-price">Rs. 330</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Veg Pizzas</span></td>
+                            <td><strong>Corn N Mushroom Pizza</strong><br><span class="menu-desc">Corn With Sauted Mushroom Mayo & Cheese</span></td>
+                            <td class="menu-price">Rs. 340</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Veg Pizzas</span></td>
+                            <td><strong>Grilled Mixed Veg Pizza</strong><br><span class="menu-desc">Exotic Veggies Pan Grilled, Mayo & Cheese</span></td>
+                            <td class="menu-price">Rs. 360</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Veg Pizzas</span></td>
+                            <td><strong>Tandoori Paneer Pizza</strong><br><span class="menu-desc">Paneer Marinated In Indian Tandoori Spices, Onion, Capsicum, Tandoori Sauce & Cheese</span></td>
+                            <td class="menu-price">Rs. 350</td>
+                        </tr>
+                        <tr class="menu-row" data-category="pizzas">
+                            <td><span class="cat-pill">Veg Pizzas</span></td>
+                            <td><strong>Peri Peri Paneer Pizza</strong><br><span class="menu-desc">Paneer Marinated In Indian Tandoori Sauce, Onion, Capsicum, Peri Peri Sauce & Cheese</span></td>
+                            <td class="menu-price">Rs. 350</td>
+                        </tr>
+                        <tr class="menu-row" data-category="burgers">
+                            <td><span class="cat-pill">Burger (Veg)</span></td>
+                            <td><strong>Veg Spinach Corn Burger</strong><br><span class="menu-desc">Fried Spinach Corn Patty, Onion, Lettuce, Tomato, Dash Of Cheese & Mayo</span></td>
+                            <td class="menu-price">Rs. 180</td>
+                        </tr>
+                        <tr class="menu-row" data-category="burgers">
+                            <td><span class="cat-pill">Burger (Veg)</span></td>
+                            <td><strong>Veg Peri Peri Burger</strong><br><span class="menu-desc">Fried Veggie Patty, Onion, Lettuce, Tomato, Dash Of Cheese & Mayo</span></td>
+                            <td class="menu-price">Rs. 165</td>
+                        </tr>
+                        <tr class="menu-row" data-category="burgers">
+                            <td><span class="cat-pill">Burger (Veg)</span></td>
+                            <td><strong>Veg Tandoori Burger</strong><br><span class="menu-desc">Fried Veggie Patty Onion, Lettuce, Tomato, Dash Of Cheese & Tandoor Mayo</span></td>
+                            <td class="menu-price">Rs. 165</td>
+                        </tr>
+                        <tr class="menu-row" data-category="burgers">
+                            <td><span class="cat-pill">Burger (Veg)</span></td>
+                            <td><strong>Veg Messy Burger</strong><br><span class="menu-desc">Fried Veggie Patty, Onion, Lettuce, Tomato, Dressing Of Cheese</span></td>
+                            <td class="menu-price">Rs. 170</td>
+                        </tr>
+                        <tr class="menu-row" data-category="burgers">
+                            <td><span class="cat-pill">Burger (Veg)</span></td>
+                            <td><strong>Veg Fiery Burger</strong><br><span class="menu-desc">Fried Veggie Patty, Onion, Lettuce, Tomato, Dash Of Hot & Spicy Mayo</span></td>
+                            <td class="menu-price">Rs. 170</td>
+                        </tr>
+                        <tr class="menu-row" data-category="burgers">
+                            <td><span class="cat-pill">Burger (Veg)</span></td>
+                            <td><strong>Veg Burger</strong><br><span class="menu-desc">Potato Veggie Patty, Onion, Lettuce, Tomato, Dash Of Cheese & Mayo</span></td>
+                            <td class="menu-price">Rs. 160</td>
+                        </tr>
+                        <tr class="menu-row" data-category="burgers">
+                            <td><span class="cat-pill">Burger (Veg)</span></td>
+                            <td><strong>Veg Monster Burger</strong><br><span class="menu-desc">4 Potato Veggie Patty, Onion, Tomato, Lettuce, Onion Rings, Fries & Wedges & Cheese & Mix Mayo Sauce, 2 Cold Drinks</span></td>
+                            <td class="menu-price">Rs. 820</td>
+                        </tr>
+                        <tr class="menu-row" data-category="burgers">
+                            <td><span class="cat-pill">Burger (Veg)</span></td>
+                            <td><strong>Veg Godzilla Burger</strong><br><span class="menu-desc">6 Potato Veggie Patty, Onion, Lettuce, Tomato, Onion Rings, Fries & Wedges, Cheese Mix Mayo Sauce, 3 Cold Drinks</span></td>
+                            <td class="menu-price">Rs. 1050</td>
+                        </tr>
+                        <tr class="menu-row" data-category="burgers">
+                            <td><span class="cat-pill">Burger (Veg)</span></td>
+                            <td><strong>Veg Paneer Monster Burger</strong><br><span class="menu-desc">4 Paneer Patty, Onion, Tomato, Lettuce, Onion Rings, Fries & Wedges, Cheese & Mix Mayo Sauce, 2 Cold Drinks</span></td>
+                            <td class="menu-price">Rs. 980</td>
+                        </tr>
+                        <tr class="menu-row" data-category="burgers">
+                            <td><span class="cat-pill">Burger (Veg)</span></td>
+                            <td><strong>Veg Paneer Godzilla Burger</strong><br><span class="menu-desc">6 Paneer Patty, Onion, Lettuce, Tomato, Onion Rings, Fries & Wedges, Cheese Mix Mayo Sauce, 3 Cold Drinks</span></td>
+                            <td class="menu-price">Rs. 1100</td>
+                        </tr>
+                        <tr class="menu-row" data-category="burgers">
+                            <td><span class="cat-pill">Non Veg Barbeque / Grill</span></td>
+                            <td><strong>Tandoori Chicken Full</strong><br><span class="menu-desc">Grilled Chicken Tandoori Served With Coleslaw And Dip</span></td>
+                            <td class="menu-price">Rs. 600</td>
+                        </tr>
+                        <tr class="menu-row" data-category="burgers">
+                            <td><span class="cat-pill">Non Veg Barbeque / Grill</span></td>
+                            <td><strong>Tandoori Chicken Half</strong><br><span class="menu-desc">Grilled Chicken Tandoori Served With Coleslaw And Dip</span></td>
+                            <td class="menu-price">Rs. 400</td>
+                        </tr>
+                        <tr class="menu-row" data-category="burgers">
+                            <td><span class="cat-pill">Non Veg Barbeque / Grill</span></td>
+                            <td><strong>Chicken Drumstick Full</strong><br><span class="menu-desc">Grilled chicken drumsticks platter</span></td>
+                            <td class="menu-price">Rs. 600</td>
+                        </tr>
+                        <tr class="menu-row" data-category="burgers">
+                            <td><span class="cat-pill">Non Veg Barbeque / Grill</span></td>
+                            <td><strong>Chicken Drumstick Half</strong><br><span class="menu-desc">Grilled chicken drumsticks half platter</span></td>
+                            <td class="menu-price">Rs. 380</td>
+                        </tr>
+                        <tr class="menu-row" data-category="burgers">
+                            <td><span class="cat-pill">Veg Barbeque / Grill</span></td>
+                            <td><strong>BBQ Paneer Tikka</strong><br><span class="menu-desc">Paneer Cubes, Onion Capsicum Seasoned In Herbs & Spices Grilled</span></td>
+                            <td class="menu-price">Rs. 250</td>
+                        </tr>
+                        <tr class="menu-row" data-category="burgers">
+                            <td><span class="cat-pill">Veg Barbeque / Grill</span></td>
+                            <td><strong>Mix Grilled Vegetables</strong><br><span class="menu-desc">Zucchini, Bell Peppers, Onion Seasoned In Bbq Marinated & Grilled</span></td>
+                            <td class="menu-price">Rs. 250</td>
+                        </tr>
+                        <tr class="menu-row" data-category="burgers">
+                            <td><span class="cat-pill">Veg Barbeque / Grill</span></td>
+                            <td><strong>Paneer Mushroom Onion & Peppers</strong><br><span class="menu-desc">Bbq Paneer, Mushroom, Onions & Bell Peppers On Skewers</span></td>
+                            <td class="menu-price">Rs. 260</td>
+                        </tr>
+                        <tr class="menu-row" data-category="burgers">
+                            <td><span class="cat-pill">Veg Barbeque / Grill</span></td>
+                            <td><strong>Grilled Mushroom Onion & Peppers</strong><br><span class="menu-desc">Bbq Of Mushroom, Onion & Bell Peppers On Skewers</span></td>
+                            <td class="menu-price">Rs. 260</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Veg)</span></td>
+                            <td><strong>Paneer Mushroom Onion Teriyaki Wrap</strong><br><span class="menu-desc">Paneer & Mushroom, Caramelized Onion, Mayo</span></td>
+                            <td class="menu-price">Rs. 170</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Veg)</span></td>
+                            <td><strong>Paneer Teriyaki Wrap</strong><br><span class="menu-desc">Paneer With Caramelized Onion, Mayo</span></td>
+                            <td class="menu-price">Rs. 155</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Veg)</span></td>
+                            <td><strong>Mushroom Onion Teriyaki Wrap</strong><br><span class="menu-desc">Mushroom With Caramelized Onions & Mayo</span></td>
+                            <td class="menu-price">Rs. 160</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Veg)</span></td>
+                            <td><strong>Paneer Makhani Wrap</strong><br><span class="menu-desc">Paneer, Onions, Capsicum, Chilli Creamy Tomato Sauce</span></td>
+                            <td class="menu-price">Rs. 165</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Veg)</span></td>
+                            <td><strong>Paneer Tikka Wrap</strong><br><span class="menu-desc">Paneer, Onions, Capsicum Mint Sauce</span></td>
+                            <td class="menu-price">Rs. 155</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Veg)</span></td>
+                            <td><strong>Tandoori Paneer Tikka Wrap</strong><br><span class="menu-desc">Tandoori Paneer, Onion, Capsicum, Tandoori Sauce</span></td>
+                            <td class="menu-price">Rs. 165</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Veg)</span></td>
+                            <td><strong>Peri Peri Paneer Wrap</strong><br><span class="menu-desc">Grilled Paneer, Onion, Capsicum, Peri Peri Sauce</span></td>
+                            <td class="menu-price">Rs. 165</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Veg)</span></td>
+                            <td><strong>Paneer Cheese & Peppers Wrap</strong><br><span class="menu-desc">Paneer, Bell Peppers, Cheese & Thousand Island Sauce</span></td>
+                            <td class="menu-price">Rs. 165</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Veg)</span></td>
+                            <td><strong>Classic Paneer Wrap</strong><br><span class="menu-desc">Paneer, Onions, Lettuce, Tomato, Coleslaw In Thousand Island</span></td>
+                            <td class="menu-price">Rs. 185</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Veg)</span></td>
+                            <td><strong>Afro Paneer Wrap</strong><br><span class="menu-desc">Grilled Paneer, Lettuce, Onion, Tomato & Tossed With Afro Sauce</span></td>
+                            <td class="menu-price">Rs. 195</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Veg)</span></td>
+                            <td><strong>Veg Club Wrap</strong><br><span class="menu-desc">Potato Veg Patty, Coleslaw, Cheese & Mix Mayo Sauce</span></td>
+                            <td class="menu-price">Rs. 165</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Veg)</span></td>
+                            <td><strong>Aloo Tikki Wrap</strong><br><span class="menu-desc">Potato Veg Patty, Onions, Capsicum, Mint Sauce</span></td>
+                            <td class="menu-price">Rs. 145</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Veg)</span></td>
+                            <td><strong>Cheese Chilly Potato Wrap</strong><br><span class="menu-desc">Fries & Cheese In Chilly Sauce</span></td>
+                            <td class="menu-price">Rs. 150</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Veg)</span></td>
+                            <td><strong>Corn Cheese Wrap</strong><br><span class="menu-desc">Corn With Cheese</span></td>
+                            <td class="menu-price">Rs. 150</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Veg)</span></td>
+                            <td><strong>Corn & Mushroom Wrap</strong><br><span class="menu-desc">Corn With Mushroom & Mayo</span></td>
+                            <td class="menu-price">Rs. 150</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Veg)</span></td>
+                            <td><strong>Grilled Mix Veg Wrap</strong><br><span class="menu-desc">Exotic Veggies Pan Tossed With Mayo</span></td>
+                            <td class="menu-price">Rs. 165</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Veg)</span></td>
+                            <td><strong>Classic Veg Wrap</strong><br><span class="menu-desc">Mix Veg Patty, Onion, Lettuce, Tomato & Coleslaw In Thousand Island</span></td>
+                            <td class="menu-price">Rs. 180</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Veg)</span></td>
+                            <td><strong>Paneer Cheese Splurge Wrap</strong><br><span class="menu-desc">Paneer & Cheese In Thousand Island Dressing</span></td>
+                            <td class="menu-price">Rs. 165</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Veg)</span></td>
+                            <td><strong>Grilled Paneer Club Wrap</strong><br><span class="menu-desc">Grilled Paneer Coleslaw And Cheese In Thousand Island Dressing</span></td>
+                            <td class="menu-price">Rs. 175</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Non Veg)</span></td>
+                            <td><strong>Chicken Tikka (Spicy or Reshami) Wrap</strong><br><span class="menu-desc">Chicken Tikka, Onions, Capsicum & Mint Sauce</span></td>
+                            <td class="menu-price">Rs. 160</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Non Veg)</span></td>
+                            <td><strong>Tandoori Chicken Wrap</strong><br><span class="menu-desc">Chicken Tikka, Onions, Capsicum & Tandoori Sauce</span></td>
+                            <td class="menu-price">Rs. 175</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Non Veg)</span></td>
+                            <td><strong>Peri Peri Chicken Wrap</strong><br><span class="menu-desc">Chicken Tikka, Onions, Capsicum & Periperi Sauce</span></td>
+                            <td class="menu-price">Rs. 175</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Non Veg)</span></td>
+                            <td><strong>Chicken Makhani Wrap</strong><br><span class="menu-desc">Chicken Tikka, Onions, Capsicum & Chilly Cream Tomato Sauce</span></td>
+                            <td class="menu-price">Rs. 165</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Non Veg)</span></td>
+                            <td><strong>BBQ Chicken Salad Wrap</strong><br><span class="menu-desc">Grilled Chicken, Coleslaw In Mix Mayo Dressing</span></td>
+                            <td class="menu-price">Rs. 160</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Non Veg)</span></td>
+                            <td><strong>Grilled Chicken Club Wrap</strong><br><span class="menu-desc">Grilled Chicken, Coleslaw In Thousand Island Sauce & Cheese</span></td>
+                            <td class="menu-price">Rs. 175</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Non Veg)</span></td>
+                            <td><strong>Chicken Teriyaki Wrap</strong><br><span class="menu-desc">Teriyaki Chicken, Caramelized Onions, Mayo</span></td>
+                            <td class="menu-price">Rs. 155</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Non Veg)</span></td>
+                            <td><strong>Steak N Cheese Wrap</strong><br><span class="menu-desc">Teriyaki Chicken, Caramelized Onions, Cheese</span></td>
+                            <td class="menu-price">Rs. 170</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Non Veg)</span></td>
+                            <td><strong>Masala Omlet Wrap</strong><br><span class="menu-desc">Egg Omelet With A Dash Of Cheese & Mayo</span></td>
+                            <td class="menu-price">Rs. 150</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Non Veg)</span></td>
+                            <td><strong>Southern Fried Chicken Wrap</strong><br><span class="menu-desc">Tenders Chicken Strips & Fries In Mix Mayo Dressings</span></td>
+                            <td class="menu-price">Rs. 165</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Non Veg)</span></td>
+                            <td><strong>Fiery Chicken Wrap</strong><br><span class="menu-desc">Tenders Chicken Strips & Fries In Hot And Sweet Sauce</span></td>
+                            <td class="menu-price">Rs. 175</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Non Veg)</span></td>
+                            <td><strong>Chicken Cheese & Peppers Wrap</strong><br><span class="menu-desc">Grilled Chicken, Bell Peppers, Cheese & Thousand Island Sauce</span></td>
+                            <td class="menu-price">Rs. 170</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Non Veg)</span></td>
+                            <td><strong>BBQ Smokey Chicken Wrap</strong><br><span class="menu-desc">Grilled Chicken In Smoked Bbq Sauce & Caramelized Onions</span></td>
+                            <td class="menu-price">Rs. 170</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Non Veg)</span></td>
+                            <td><strong>Seekh Kabab Wrap</strong><br><span class="menu-desc">Chicken Seekh Kabab, Onions, Capsicum & Mint Sauce</span></td>
+                            <td class="menu-price">Rs. 175</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Non Veg)</span></td>
+                            <td><strong>Big Chicken Fillet Wrap</strong><br><span class="menu-desc">Large Fried Chicken, Onions, Tomatoes, Lettuce & Dash Of Cheese In Mix Mayo</span></td>
+                            <td class="menu-price">Rs. 190</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Non Veg)</span></td>
+                            <td><strong>Classic Chicken Wrap</strong><br><span class="menu-desc">Grilled Chicken, Onions, Lettuce, Tomatoes & Coleslaw In Thousand Island</span></td>
+                            <td class="menu-price">Rs. 190</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Non Veg)</span></td>
+                            <td><strong>Fish Fillet Wrap</strong><br><span class="menu-desc">Fried Fish And Coleslaw In Mixed Mayo Dressing</span></td>
+                            <td class="menu-price">Rs. 190</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Non Veg)</span></td>
+                            <td><strong>Afro Chicken Wrap</strong><br><span class="menu-desc">Grilled Chicken, Coleslaw, Tomato, Onion & Tossed In Afro Sauce</span></td>
+                            <td class="menu-price">Rs. 200</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Non Veg)</span></td>
+                            <td><strong>Chicken Cheese Splurge Wrap</strong><br><span class="menu-desc">Grilled Chicken, Cheese & Thousand Island Dressing</span></td>
+                            <td class="menu-price">Rs. 175</td>
+                        </tr>
+                        <tr class="menu-row" data-category="wraps">
+                            <td><span class="cat-pill">Wraps (Non Veg)</span></td>
+                            <td><strong>Chicken Shawrma Wrap</strong><br><span class="menu-desc">Grilled Chicken, Onions, Capsicum, Coleslaw With Mayo & Chilli Tomato Sauce</span></td>
+                            <td class="menu-price">Rs. 180</td>
+                        </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="3">* GST applicable on all menu prices.</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+
+                <div class="text-center mt-5">
+                    <a href="tel:+918752939999" class="btn-pill-emerald">Call 87529 39999 to Order or Book</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row footer-grid">
+                <div class="col-md-3 mb-4">
+                    <h3 class="footer-brand">PARSIK CAFE<span class="gold-dot">.</span></h3>
+                    <p class="footer-desc">Good food. Better mood. Aesthetic vibes, freshly made pizzas, giant burgers, and grills in Kalwa.</p>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <p class="footer-heading">EXPLORE</p>
+                    <ul class="footer-list">
+                        <li><a href="index.html" class="footer-link">Home</a></li>
+                        <li><a href="menu.html" class="footer-link">Full Menu</a></li>
+                        <li><a href="about.html" class="footer-link">Our Story</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact &amp; Visit</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <p class="footer-heading">VISIT US</p>
+                    <p class="footer-desc">Opposite Reliance Market, Parsik Nagar, Kalwa, Thane</p>
+                    <p class="footer-desc">Hours: [TO REPLACE]</p>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <p class="footer-heading">CONNECT</p>
+                    <a href="tel:+918752939999" class="btn-hard-gold">CALL 87529 39999</a>
+                    <p class="footer-insta"><a href="[TO REPLACE]" target="_blank" class="footer-link">@parsikcafe on Instagram</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>2026 Parsik Cafe, Kalwa. Built with owner permission.</p>
+                <p>Crafted in Kalwa, for good food lovers.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
